@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 ⚡ About Me<br>I am an AI-powered Full-Stack Web Developer driven by a passion for building fast, responsive, and highly interactive digital experiences. By combining core web fundamentals with modern AI-driven workflows, I transform complex ideas into seamless, functional applications.<br><br>🛠️ "Building smarter web applications and resolving end-to-end technical challenges."<br><br>💻 Tech Stack & Tools<br>🎨 Frontend: HTML5 • CSS3 • JavaScript (ES6+) • Vite • React.js<br><br>⚙️ Backend: Node.js • Express.js • RESTful APIs<br><br>🗄️ Database: MongoDB<br><br>🤖 Core Focus: AI Integration • Responsive Web Architecture • IT Problem Solving<br><br>🌟 What I Bring to the Table<br>🌐 Full-Stack Development: End-to-end web architecture from smooth front-end UIs to secure back-end APIs.<br><br>📱 Responsive & Interactive Design: Crafting mobile-first, high-performance user interfaces.<br><br>🔧 IT Problem Solver: A versatile enthusiast dedicated to diagnosing, troubleshooting, and resolving any technical bottlenecks.<br><br>🤖 AI Integration: Pushing the boundaries of modern web technologies using cutting-edge AI tools.
 
 
